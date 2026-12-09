@@ -8,6 +8,14 @@ Built for the **Cambridge EduX Hackathon 2026 (Oceania Edition)** — Challenge 
 
 ---
 
+## Pitch Video
+
+[![Watch the TeachSmart hackathon pitch](https://img.youtube.com/vi/Z8Je3YLxR5A/hqdefault.jpg)](https://youtu.be/Z8Je3YLxR5A)
+
+The pitch given at the Cambridge EduX Hackathon 2026, walking through the problem, the curriculum-aware search, and the trust scorecard. [Watch on YouTube](https://youtu.be/Z8Je3YLxR5A).
+
+---
+
 ## Why TeachSmart?
 
 Teachers spend **5–10 hours per week** searching for teaching resources online. What they find tends to be:
@@ -283,6 +291,7 @@ The repo includes configuration for **Railway** (`railway.toml`, `nixpacks.toml`
 - [HOW-TO-RUN.md](HOW-TO-RUN.md) — step-by-step run guide
 - [HOW-IT-WORKS.md](HOW-IT-WORKS.md) — technical deep-dive per route
 - [TEAM-PITCH-GUIDE.md](TEAM-PITCH-GUIDE.md) — hackathon pitch deck + diagrams
+- [Pitch video](https://youtu.be/Z8Je3YLxR5A) — the hackathon pitch, on YouTube
 - [CLAUDE.md](CLAUDE.md) — context file for Claude Code
 
 ---
